@@ -1,17 +1,6 @@
-# Jaideep Patel — Revenue Intelligence Engine V2
-
-A static website with a Three.js 3D scene, GSAP ScrollTrigger, Lenis smooth scrolling, and responsive content. All runtime libraries are included locally; no build step or CDN is required.
-
-## Deploy on GitHub Pages
-1. Extract this archive.
-2. Open your existing website repository's Code page.
-3. Upload the contents of the extracted folder (including the vendor folder), replacing files with matching names. Keep index.html at the repository root.
-4. Commit changes to main.
-5. In Settings > Pages select Deploy from a branch, main, / (root). Save if needed.
-6. Check the Actions tab for a successful deployment. Open the published URL.
-
-All assets and scripts use relative paths, so this works on both user and project Pages sites. For local testing use a local HTTP server (for example python -m http.server 8000) rather than opening index.html directly, since ES modules require HTTP.
-
-The scene includes a canvas fallback for browsers without hardware-accelerated WebGL and respects reduced-motion settings. Third-party notices are in vendor/README-LICENSES.txt. GSAP uses its standard no-charge license rather than an MIT license.
-
-Your profile, headshot and contact details will be publicly accessible on GitHub Pages.
+# Jaideep Patel — Revenue Intelligence
+A static portfolio with eight scroll-linked camera stops, using Jaideep's V2 content and headshot. The layout and motion are based on Ankit Dhaka's portfolio, with permission. Scene geometry is generated locally. Three.js and its license are included in vendor/.
+## GitHub Pages
+Extract this archive and commit its contents to the root of your repository. Under Settings → Pages, choose Deploy from a branch, select your branch and /(root), and save.
+## Local preview
+Run python3 -m http.server 8000 in the extracted directory and open http://localhost:8000. Use an HTTP server for the ES modules. The 3D scene uses WebGL 2 with a software canvas fallback that shares its camera path. With reduced motion enabled the camera stays at its opening view.
